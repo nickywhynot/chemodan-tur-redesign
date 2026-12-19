@@ -1,0 +1,13 @@
+{
+  "name": "chemodan-tur-redesign",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/scene.js --bundle --format=iife --minify --legal-comments=inline --outfile=assets/island.js",
+    "check": "node --check app.js && node --check src/scene.js && node --check assets/island.js"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "three": "0.186.1"
+  }
+}

@@ -5,6 +5,7 @@
 <meta name="description" content="Неофициальное интерактивное демо нового дизайна главной страницы «Чемодан-Тур».">
 <title>Чемодан-Тур · Демо главной</title>
 <link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="island.css"><script defer src="assets/island.js"></script>
 </head><body>
 <a class="skip" href="#content">Перейти к содержанию</a>
 <main id="content" class="mock" aria-label="Демо главной страницы «Чемодан-Тур»">
@@ -14,6 +15,25 @@
     <source media="(max-width: 760px)" srcset="assets/mobile.webp" width="780" height="5332">
     <img src="assets/desktop.webp" width="2880" height="4970" alt="" fetchpriority="high">
   </picture>
+  <section class="trip" aria-label="Остров в чемодане"><div class="trip-stage"><canvas data-island role="button" tabindex="0" aria-label="Открыть чемодан" title="Нажмите, чтобы открыть или закрыть чемодан. Проведите в сторону, чтобы повернуть."></canvas><button type="button" class="motion" aria-label="Приостановить анимацию"></button></div><div class="trip-copy" aria-hidden="true"><div class="trip-title">Путешествие<br>начинается<br>с <span>«Чемодана»<svg viewBox="0 0 455 30" preserveAspectRatio="none"><path fill="#ff9518" d="M3 22 Q174 -7 414 6 Q457 9 451 15 Q249 5 31 27 Q-4 30 3 22Z"/><path d="M39 28 Q182 9 308 13" fill="none" stroke="#ff9518" stroke-width="2" stroke-linecap="round"/></svg></span></div>
+<p>Подберём тур из Тюмени или Екатеринбурга<br> под ваши даты и бюджет.</p>
+<div class="cta"><span class="faces"><img alt="" src="assets/14.webp"><img alt="" src="assets/15.webp"><img alt="" src="assets/16.webp"></span>Подобрать с агентом
+<svg
+  class="lucide lucide-arrow-up-right"
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.85"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M6 6h12v12" />
+  <path d="M6 18 18 6" />
+</svg>
+</div></div></section>
   <div id="landmarks"></div>
   <div id="hotspots"></div>
 </main>
