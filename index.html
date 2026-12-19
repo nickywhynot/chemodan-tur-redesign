@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#fcf9f2">
+<meta name="description" content="Неофициальное интерактивное демо нового дизайна главной страницы «Чемодан-Тур».">
+<title>Чемодан-Тур · Демо главной</title>
+<link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head><body>
+<a class="skip" href="#content">Перейти к содержанию</a>
+<main id="content" class="mock" aria-label="Демо главной страницы «Чемодан-Тур»">
+  <h1 class="sr">Путешествие начинается с «Чемодана»</h1>
+  <p class="sr">Подберём тур из Тюмени или Екатеринбурга под ваши даты и бюджет. Интерактивный макет. Туры и бронирование на официальном сайте агентства.</p>
+  <picture>
+    <source media="(max-width: 760px)" srcset="assets/mobile.webp" width="780" height="5332">
+    <img src="assets/desktop.webp" width="2880" height="4970" alt="" fetchpriority="high">
+  </picture>
+  <div id="landmarks"></div>
+  <div id="hotspots"></div>
+</main>
+<dialog id="dialog" aria-labelledby="dialog-title">
+ <div class="sheet"><header><h2 id="dialog-title"></h2><form method="dialog"><button class="close" aria-label="Закрыть">×</button></form></header><div id="dialog-body"></div></div>
+</dialog>
+</body></html>
